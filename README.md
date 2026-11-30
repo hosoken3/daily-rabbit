@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2Fd56e1f06?alt=media&token=e52bc8f2-053a-403c-8e62-3bef53aa1373)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F480925c1?alt=media&token=09e52a41-c154-49ff-8d4d-efb35a0842e7)
 
 **画像情報:**
-- 品種: unknown
-- 最終更新: 2026-11-29 04:23
+- 品種: lionhead
+- 最終更新: 2026-11-30 04:55
 
 ---
 
