@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2Fe558807c?alt=media&token=5128489e-7724-4fdd-bd70-b528eabd722c)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2Fc6bd4e9a?alt=media&token=ea93b2c2-ac26-4bf6-a941-9bf176159212)
 
 **画像情報:**
-- 品種: unknown
-- 最終更新: 2026-12-02 18:57
+- 品種: mixed
+- 最終更新: 2026-12-03 22:39
 
 ---
 
