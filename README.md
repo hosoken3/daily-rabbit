@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F5183fefc?alt=media&token=aba9085c-afb4-4085-b6eb-e54164ad62ee)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2Feb214276?alt=media&token=00ccf919-e341-4d54-8d23-601f69508f89)
 
 **画像情報:**
-- 品種: english spot
-- 最終更新: 2026-12-05 05:00
+- 品種: unknown
+- 最終更新: 2026-12-06 04:41
 
 ---
 
