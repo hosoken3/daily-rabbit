@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F278cf552?alt=media&token=b05d9ed1-0933-488e-be27-b9b25f290c67)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F709b650b?alt=media&token=c39f536d-83dc-4e07-bd5d-8dda0cb50d14)
 
 **画像情報:**
-- 品種: belgian hare
-- 最終更新: 2026-12-09 08:22
+- 品種: britannia petite
+- 最終更新: 2026-12-10 11:54
 
 ---
 
