@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F709b650b?alt=media&token=c39f536d-83dc-4e07-bd5d-8dda0cb50d14)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F120d1e5a?alt=media&token=aa0686c3-7913-4a26-af0d-03d7edceeb72)
 
 **画像情報:**
-- 品種: britannia petite
-- 最終更新: 2026-12-10 11:54
+- 品種: mixed
+- 最終更新: 2026-12-11 12:38
 
 ---
 
