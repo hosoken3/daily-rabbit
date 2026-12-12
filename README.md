@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F120d1e5a?alt=media&token=aa0686c3-7913-4a26-af0d-03d7edceeb72)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F4d0528be?alt=media&token=b97ba76d-6545-4722-8bde-b861903fa538)
 
 **画像情報:**
-- 品種: mixed
-- 最終更新: 2026-12-11 12:38
+- 品種: holland lop
+- 最終更新: 2026-12-12 12:48
 
 ---
 
