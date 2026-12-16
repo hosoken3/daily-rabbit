@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2Fd2bf4716?alt=media&token=abb71e01-741b-4256-84ed-a0409a5ffca9)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F844e1c05?alt=media&token=4452cdbc-8526-4d51-a5f9-03626bb2c979)
 
 **画像情報:**
-- 品種: french lop
-- 最終更新: 2026-12-15 17:26
+- 品種: rex
+- 最終更新: 2026-12-16 10:29
 
 ---
 
