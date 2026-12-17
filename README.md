@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F844e1c05?alt=media&token=4452cdbc-8526-4d51-a5f9-03626bb2c979)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2Fdabd1a2b?alt=media&token=c0fcfa5d-5071-4c2f-bcbd-0339f5eef5d4)
 
 **画像情報:**
-- 品種: rex
-- 最終更新: 2026-12-16 10:29
+- 品種: dutch
+- 最終更新: 2026-12-17 03:47
 
 ---
 
