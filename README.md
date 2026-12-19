@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F7dc57fdf?alt=media&token=20768a3b-1b26-48d6-89e3-8b291b8c4cae)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F19a4f073?alt=media&token=40fe36c9-09d2-4e93-b2e0-5f47b43d9d4c)
 
 **画像情報:**
-- 品種: american
-- 最終更新: 2026-12-18 03:00
+- 品種: netherland dwarf
+- 最終更新: 2026-12-19 02:57
 
 ---
 
