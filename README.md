@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F19a4f073?alt=media&token=40fe36c9-09d2-4e93-b2e0-5f47b43d9d4c)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F4980879d?alt=media&token=f188dbf3-d0a4-4e0b-852b-780fa613a77e)
 
 **画像情報:**
-- 品種: netherland dwarf
-- 最終更新: 2026-12-19 02:57
+- 品種: hotot
+- 最終更新: 2026-12-20 02:42
 
 ---
 
