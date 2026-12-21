@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F4980879d?alt=media&token=f188dbf3-d0a4-4e0b-852b-780fa613a77e)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F38e745c6?alt=media&token=775eec00-91ef-470e-9e45-6d5a3a9b6a2c)
 
 **画像情報:**
-- 品種: hotot
-- 最終更新: 2026-12-20 02:42
+- 品種: britannia petite
+- 最終更新: 2026-12-21 02:57
 
 ---
 
