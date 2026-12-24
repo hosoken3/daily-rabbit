@@ -1,10 +1,10 @@
 # 今日の癒しうさぎ 🐰
 
-![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F45ecab94?alt=media&token=f44b1c1b-ed7c-4611-85d7-8ec2d499e9db)
+![今日のうさぎ](https://firebasestorage.googleapis.com/v0/b/rabbitdb-9370d.appspot.com/o/rabbits%2F6aed9bed?alt=media&token=b7e68e27-644d-4dfc-9ee9-8ea5291016be)
 
 **画像情報:**
-- 品種: mini lop
-- 最終更新: 2026-12-23 03:54
+- 品種: new zealand
+- 最終更新: 2026-12-24 03:57
 
 ---
 
